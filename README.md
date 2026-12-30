@@ -1,39 +1,39 @@
+## Buhyun Hwang
 
-<header>
-  <div align='center'>
-    <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=BUHYUN&fontSize=90" />
-    <h3><strong>Buhyun Hwang</strong></h3>
-    <p>Systems Management Engineering</p>
-    <p>(기술 데이터 공학 전공)</p>
-    <strong><a href="https://www.notion.so/about-5c091f56ce7b49c09212dbff1cbaced7">read me more</a>
-  </div>
-</header>
-  
-<body>
-  <div align='center'>
-    <br>
-    <h3>Languages and Tools</h3>
-        <img src="https://img.shields.io/badge/HTML-000000?style=round-square&logo=HTML5&logoColor=red"/>
-        <img src="https://img.shields.io/badge/CSS-000000?style=round-square&logo=css3&logoColor=blue"/>
-        <img src="https://img.shields.io/badge/JavaScript-000000?style=round-square&logo=JavaScript&logoColor=yellow"/>
-        <img src="https://img.shields.io/badge/Vue.js-000000?style=round-square&logo=Vue.js&logoColor=bluegreen"/>
-        <img src="https://img.shields.io/badge/Node.js-000000?style=round-square&logo=Node.js&logoColor=bluegreen"/>
-        <img src="https://img.shields.io/badge/Bootstrap-000000?style=round-square&logo=Bootstrap&logoColor=7952B3"/>
-        <img src="https://img.shields.io/badge/Python-000000?style=round-square&logo=Python&logoColor=blue"/>
-        <img src="https://img.shields.io/badge/MySQL-000000?style=round-square&logo=MySQL&logoColor=4479A1">
-      <h5></h5>
-        <img src="https://img.shields.io/badge/GitHub-000000?style=round-square&logo=GitHub&logoColor=bluegreen"/>
-        <img src="https://img.shields.io/badge/Visual Studio Code-000000?style=round-square&logo=Visual Studio Code&logoColor=007ACC"/>
-    <br>
-    <br>
-    <h3>Contact</h3>
-    <p>
-      <a href="mailto:hwangbh8@naver.com"><img src="https://img.shields.io/badge/Gmail-000000?style=round-square&logo=gmail&logoColor=EA4335"/></a>
-      <a href="https://www.instagram.com/_buhyeon_/"><img src="https://img.shields.io/badge/Instagram-000000?style=round-square&logo=Instagram&logoColor=E4405F"/></a>
-    </p>
-    <br>
+한양대학교 대학원 석사 과정([SMDA 연구실](https://smda.hanyang.ac.kr/))에서 확산모형(diffusion)으로 불균형 데이터를 증강하는 연구를 합니다.<br>
+이전에는 개발자를 꿈꾸며 백엔드와 클라우드를 공부했습니다.
 
-  ![buhyun's GitHub stats](https://github-readme-stats.vercel.app/api?username=buhyun1&show_icons=true&theme=radical)
+### Projects
 
-  </div>
-</body>
+**[Diffusion]** · Python, PyTorch<br>
+Classifier guidance와 entropy guidance로 부족한 결함 이미지를 생성해 불균형 분류를 개선하는 연구
+
+**[Koco]** · Docker, AWS, Kubernetes, Terraform<br>
+코딩테스트 학습 서비스의 클라우드 담당. AI 서버와 크롤러를 Docker로 컨테이너화하고, 이미지 빌드부터 배포까지 자동화
+
+**ANIOP** · Flutter, FastAPI, PostgreSQL, Docker<br>
+취업 준비생을 위한 경제 뉴스 앱. 관심사 기반 뉴스 추천, Sentence-BERT 중복 기사 탐지, LLM 퀴즈 생성
+
+### Stack
+
+**ML**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+
+**Backend & App**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+**Cloud**<br>
+![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat&logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+### Contact
+
+[Email](mailto:hwangbh8@naver.com) · [Notion](https://app.notion.com/p/1d683bcb36ba8367b44701ec923991c5) · [Blog](https://hwangbh8.tistory.com/)
