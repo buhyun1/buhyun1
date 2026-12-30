@@ -5,13 +5,13 @@
 
 ### Projects
 
-**[Diffusion]** · Python, PyTorch<br>
+**[Diffusion]**  Python, PyTorch<br>
 Classifier guidance와 entropy guidance로 부족한 결함 이미지를 생성해 불균형 분류를 개선하는 연구
 
-**[Koco]** · Docker, AWS, Kubernetes, Terraform<br>
+**[Koco]**  Docker, AWS, Kubernetes, Terraform<br>
 코딩테스트 학습 서비스의 클라우드 담당. AI 서버와 크롤러를 Docker로 컨테이너화하고, 이미지 빌드부터 배포까지 자동화
 
-**ANIOP** · Flutter, FastAPI, PostgreSQL, Docker<br>
+**[ANIOP]**  Flutter, FastAPI, PostgreSQL, Docker<br>
 취업 준비생을 위한 경제 뉴스 앱. 관심사 기반 뉴스 추천, Sentence-BERT 중복 기사 탐지, LLM 퀴즈 생성
 
 ### Stack
